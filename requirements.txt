@@ -1,0 +1,14 @@
+# cloak-browser-stack 依赖（实验室 R7 venv 实测冻结，2026-12-08）
+botasaurus_driver==4.0.101
+botasaurus_proxy_authentication==1.0.16
+certifi==2026.11.20
+charset-normalizer==3.5.3
+Deprecated==3.0.1
+idna==3.21
+javascript_fixes==1.1.29
+psutil==7.2.2
+PyVirtualDisplay==3.0
+requests==2.34.2
+urllib3==2.8.0
+websocket-client==1.9.2
+wrapt==2.5.2
